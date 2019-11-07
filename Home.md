@@ -1,7 +1,7 @@
 ##  1. nedelja [4.11.2019.-10.11.2019.]
 
     * Urađeno:
-       1. Implementirano iscrtavanje koordinatni sistem
+       1. Implementirano iscrtavanje koordinatnog sistema
        2. Implementirano iscrtavanje zmijice
        3. Implementirane kontrole za kretanje zmijice
 
